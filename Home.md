@@ -3,8 +3,7 @@ Source <a href="http://getopenerp.com/install-odoo-v8-ubuntu-github/" target="_b
 
 Import opendas-addons \:
 
-    mkdir -p ~/workspace/opendas/opendas-addons/
-    git init
+    mkdir -p ~/workspace/opendas/
     git clone https://github.com/ASPerience/opendas-addons.git
  
 ### Configuration
