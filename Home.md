@@ -1,4 +1,7 @@
 ### Installation
+**Important !** Use the community version
+
+    git clone https://github.com/OCA/OCB.git odoo
 Source <a href="http://getopenerp.com/install-odoo-v8-ubuntu-github/" target="_blank">=> Odoo Installation Guide</a>
 
 Import opendas-addons \:
